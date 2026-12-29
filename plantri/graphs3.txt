@@ -1,0 +1,2 @@
+3 bc,a,a
+3 bc,ac,ab

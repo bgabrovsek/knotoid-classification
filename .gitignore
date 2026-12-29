@@ -1,0 +1,10 @@
+data/
+plot/
+old/
+Classification_of_knotoids_latex/
+Classification_of_knotoids_old_latex/
+__pycache__/
+*.pyc
+.git.corrupt-backup-*/
+results/log/
+results/log.txt

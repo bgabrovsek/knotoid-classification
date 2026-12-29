@@ -1,0 +1,6 @@
+4 bcd,adc,abd,acb
+4 bc,acd,adb,bc
+4 bc,ad,ad,bc
+4 b,acd,bd,bc
+4 b,ac,bd,c
+4 b,acd,b,b
